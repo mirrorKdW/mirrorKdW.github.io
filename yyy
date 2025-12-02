@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Téléchargements</title>
+<style>
+    body {
+        margin: 0;
+        padding: 20px;
+        background: #000000;
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 35px;
+        color: #ff3636;
+        text-shadow: 0 0 10px red;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 500px;
+        margin: 30px auto;
+        background: #0f0f0f;
+        border: 2px solid red;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 15px;
+    }
+
+    .card h2 {
+        margin: 0;
+        color: white;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .card p {
+        text-align: center;
+        opacity: 0.8;
+        margin: 10px 0 20px;
+    }
+
+    .btn {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+        padding: 12px;
+        text-align: center;
+        background: red;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff5c5c;
+        box-shadow: 0 0 10px red;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Téléchargements</h1>
+
+<!-- ------------------- CARTE 1 ------------------- -->
+<div class="card">
+    <img src="https://via.placeholder.com/600x300" alt="Miniature">
+    <h2>PS4 PACK</h2>
+    <p>Un pack regroupant plusieurs outils pour votre PS4.</p>
+    <a class="btn" href="TON-LIEN-DE-TELECHARGEMENT">Télécharger</a>
+    <a class="btn" href="LIEN-DE-LA-VIDEO">Vidéo</a>
+</div>
+
+<!-- ------------------- CARTE 2 ------------------- -->
+<div class="card">
+    <img src="https://via.placeholder.com/600x300" alt="Miniature">
+    <h2>PACK MENU</h2>
+    <p>Collection de menus et outils utiles.</p>
+    <a class="btn" href="TON-LIEN-DE-TELECHARGEMENT">Télécharger</a>
+    <a class="btn" href="LIEN-DE-LA-VIDEO">Vidéo</a>
+</div>
+
+<!-- ------------------- CARTE 3 ------------------- -->
+<div class="card">
+    <img src="https://via.placeholder.com/600x300" alt="Miniature">
+    <h2>OUTIL PC</h2>
+    <p>Outil essentiel pour ordinateur, installation rapide.</p>
+    <a class="btn" href="TON-LIEN-DE-TELECHARGEMENT">Télécharger</a>
+    <a class="btn" href="LIEN-DE-LA-VIDEO">Vidéo</a>
+</div>
+
+</body>
+</html>
